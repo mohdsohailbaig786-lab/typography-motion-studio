@@ -1,6 +1,6 @@
 TypoMotion Studio V1 — bundled font licenses
 
-WOFF2 font payloads are embedded in same-origin CSS files; no remote font requests.
+Standalone WOFF2 files are bundled in fonts/ and served by this site with local @font-face rules; no remote font requests.
 
 Inter
 Source: https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt
